@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Privacy Policy for Python Compiler (com.Techdivora.python_compiler), an Android Python programming IDE developed by TechDivora." />
+  <meta name="theme-color" content="#0D1117" />
+  <title>Privacy Policy — Python Compiler | TechDivora</title>
+  <style>
+    :root,
+    [data-theme="dark"] {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --surface-elevated: #1f2630;
+      --border: #30363d;
+      --border-subtle: #21262d;
+      --text: #e6edf3;
+      --text-muted: #8b949e;
+      --primary: #3b82f6;
+      --primary-hover: #60a5fa;
+      --primary-soft: rgba(59, 130, 246, 0.14);
+      --secondary: #06b6d4;
+      --secondary-soft: rgba(6, 182, 212, 0.14);
+      --success: #22c55e;
+      --success-soft: rgba(34, 197, 94, 0.14);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.14);
+      --header-bg: rgba(13, 17, 23, 0.86);
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+      color-scheme: dark;
+    }
+
+    [data-theme="light"] {
+      --bg: #f3f6fa;
+      --surface: #ffffff;
+      --surface-elevated: #eaeef4;
+      --border: #d0d7de;
+      --border-subtle: #e5e9f0;
+      --text: #1f2328;
+      --text-muted: #57606a;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-soft: rgba(37, 99, 235, 0.1);
+      --secondary: #0891b2;
+      --secondary-soft: rgba(8, 145, 178, 0.1);
+      --success: #16a34a;
+      --success-soft: rgba(22, 163, 74, 0.1);
+      --warning: #d97706;
+      --warning-soft: rgba(217, 119, 6, 0.1);
+      --header-bg: rgba(243, 246, 250, 0.88);
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+      color-scheme: light;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(900px 420px at 12% -6%, var(--primary-soft), transparent 60%),
+        radial-gradient(700px 360px at 92% 0%, var(--secondary-soft), transparent 58%),
+        var(--bg);
+      background-repeat: no-repeat;
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    code, .mono {
+      font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+    }
+
+    code {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 0.12em 0.42em;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    a:hover {
+      color: var(--primary-hover);
+      text-decoration: underline;
+    }
+
+    /* Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: var(--header-bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      flex-shrink: 0;
+      box-shadow: 0 2px 10px rgba(59, 130, 246, 0.25);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 0.98rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      background: var(--surface-elevated);
+      border-color: var(--primary);
+      text-decoration: none;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+      color: #ffffff;
+    }
+
+    .btn svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .badge-blue {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: rgba(59, 130, 246, 0.25);
+    }
+
+    .badge-cyan {
+      background: var(--secondary-soft);
+      color: var(--secondary);
+      border-color: rgba(6, 182, 212, 0.25);
+    }
+
+    .badge-green {
+      background: var(--success-soft);
+      color: var(--success);
+      border-color: rgba(34, 197, 94, 0.25);
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+    }
+
+    .hero-lead {
+      margin: 0 0 22px;
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 74ch;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .meta-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .meta-value {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    /* Quick Highlights */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .highlight-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .highlight-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      background: var(--primary-soft);
+      color: var(--primary);
+      margin-bottom: 2px;
+    }
+
+    .highlight-icon.cyan {
+      background: var(--secondary-soft);
+      color: var(--secondary);
+    }
+
+    .highlight-icon.green {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .highlight-icon.amber {
+      background: var(--warning-soft);
+      color: var(--warning);
+    }
+
+    .highlight-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .highlight-card h3 {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .highlight-card p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Layout with Sidebar TOC */
+    .layout {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 84px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .toc-title {
+      margin: 0 0 12px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+    }
+
+    .toc nav {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .toc a {
+      display: block;
+      padding: 7px 10px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      border-left: 2px solid transparent;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .toc a:hover {
+      background: var(--surface-elevated);
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .toc a.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+      border-left-color: var(--primary);
+    }
+
+    /* Policy Sections */
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .policy-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 26px;
+      scroll-margin-top: 84px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .section-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .policy-section h2 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .policy-section h3 {
+      margin: 18px 0 8px;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .policy-section p {
+      margin: 0 0 12px;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+      font-size: 0.93rem;
+    }
+
+    .policy-section li {
+      margin-bottom: 6px;
+    }
+
+    .policy-section li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Callout */
+    .callout {
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      background: var(--primary-soft);
+      font-size: 0.88rem;
+      line-height: 1.55;
+    }
+
+    .callout.warning {
+      border-color: rgba(245, 158, 11, 0.35);
+      background: var(--warning-soft);
+    }
+
+    .callout strong {
+      color: var(--text);
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0 4px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    th {
+      background: var(--surface-elevated);
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .pill-yes {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .pill-no {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .pill-opt {
+      background: var(--secondary-soft);
+      color: var(--secondary);
+    }
+
+    /* Permissions Grid */
+    .perm-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .perm-box {
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+      border-radius: 10px;
+      padding: 14px;
+    }
+
+    .perm-box-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .perm-box p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact Card */
+    .contact-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 14px;
+      padding: 18px 20px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .contact-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .contact-email {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 40px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--surface-elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .toc {
+        position: static;
+        padding: 14px 16px;
+      }
+
+      .toc nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .toc a {
+        border-left: none;
+        border: 1px solid var(--border-subtle);
+        background: var(--surface-elevated);
+        padding: 5px 10px;
+        font-size: 0.8rem;
+      }
+
+      .toc a.active {
+        border-color: var(--primary);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .topbar-inner {
+        padding: 10px 14px;
+      }
+
+      .btn-label {
+        display: none;
+      }
+
+      .container {
+        padding: 20px 14px 48px;
+      }
+
+      .hero {
+        padding: 22px 18px;
+      }
+
+      .policy-section {
+        padding: 18px;
+      }
+    }
+
+    /* Print */
+    @media print {
+      :root, [data-theme="dark"], [data-theme="light"] {
+        --bg: #ffffff;
+        --surface: #ffffff;
+        --surface-elevated: #f6f8fa;
+        --border: #d0d7de;
+        --border-subtle: #e5e9f0;
+        --text: #1f2328;
+        --text-muted: #57606a;
+        --primary: #1d4ed8;
+        --primary-soft: #eff6ff;
+        --secondary: #0e7490;
+        --secondary-soft: #ecfeff;
+        --success: #15803d;
+        --success-soft: #f0fdf4;
+        --warning: #b45309;
+        --warning-soft: #fffbeb;
+      }
+
+      body {
+        background: #ffffff;
+      }
+
+      .topbar, .toc, .contact-actions, .toast, .footer-links {
+        display: none !important;
+      }
+
+      .layout {
+        display: block;
+      }
+
+      .hero, .policy-section, .highlight-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+
+      .policy-section {
+        margin-bottom: 14px;
+      }
+
+      a::after {
+        content: "";
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand" aria-label="Python Compiler Privacy Policy Home">
+        <svg class="brand-logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0D1117" />
+          <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#30363D" stroke-width="3" />
+          <path d="M17 44V20H25.5C30.2 20 33 22.6 33 26.8C33 31 30.2 33.6 25.5 33.6H21.2V44H17ZM21.2 29.8H25.1C27.5 29.8 28.8 28.6 28.8 26.8C28.8 25 27.5 23.8 25.1 23.8H21.2V29.8Z" fill="#3B82F6" />
+          <path d="M38.8 49.5L41.4 42.7L34.7 26.5H39.1L43.5 38.2L47.9 26.5H52.1L42.8 49.5H38.8Z" fill="#06B6D4" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Python Compiler</span>
+          <span class="brand-sub">Privacy Policy &bull; TechDivora</span>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <button type="button" class="btn" id="printBtn" title="Print or save as PDF">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span class="btn-label">Print / PDF</span>
+        </button>
+        <button type="button" class="btn" id="themeToggle" aria-label="Switch color theme" title="Toggle light/dark theme">
+          <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span class="btn-label" id="themeLabel">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-blue">Android Application</span>
+        <span class="badge badge-green">No Account Required</span>
+        <span class="badge badge-cyan">HTTPS Encrypted</span>
+      </div>
+      <h1>Privacy Policy for Python Compiler</h1>
+      <p class="hero-lead">
+        This Privacy Policy explains how <strong>TechDivora</strong> handles information when you use the
+        <strong>Python Compiler</strong> mobile IDE on Android. We designed the app to keep your projects local on your
+        device, avoid unnecessary permissions, and be transparent about online execution and advertising services.
+      </p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="meta-label">Developer</span>
+          <span class="meta-value">TechDivora</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Package Name</span>
+          <span class="meta-value mono">com.Techdivora.python_compiler</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">December 26, 2026</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Contact</span>
+          <span class="meta-value"><a href="mailto:techdivora@gmail.com">techdivora@gmail.com</a></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights" aria-label="Privacy at a glance">
+      <div class="highlight-card">
+        <div class="highlight-icon green">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+        </div>
+        <h3>No Accounts or Tracking Servers</h3>
+        <p>Write and run Python code without signing in. TechDivora does not operate personal-data or user-tracking servers.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+            <path d="M9 9h6v6H9z"></path>
+            <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+          </svg>
+        </div>
+        <h3>Local-First Workspace</h3>
+        <p>Source files, project folders, drafts, settings, and run history stay in private app storage on your device.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon cyan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+        </div>
+        <h3>Encrypted HTTPS Execution</h3>
+        <p>Only active code, selected Python version/options, and stdin are sent over HTTPS to the provider you choose.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon amber">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 16v-4"></path>
+            <path d="M12 8h.01"></path>
+          </svg>
+        </div>
+        <h3>Consent-Aware Ads</h3>
+        <p>Google AdMob ads respect UMP consent choices and are never shown inside the code editor or during active execution.</p>
+      </div>
+    </section>
+
+    <div class="layout">
+      <aside class="toc" aria-label="Table of contents">
+        <p class="toc-title">On This Page</p>
+        <nav id="tocNav">
+          <a href="#overview">1. Overview &amp; No Account</a>
+          <a href="#local-storage">2. Local Files &amp; Settings</a>
+          <a href="#execution">3. Online Execution</a>
+          <a href="#import-export">4. File Import, Export &amp; Share</a>
+          <a href="#ads">5. Ads &amp; Consent (AdMob)</a>
+          <a href="#data-summary">6. Data Safety Summary</a>
+          <a href="#permissions">7. App Permissions</a>
+          <a href="#retention">8. Retention &amp; Deletion</a>
+          <a href="#rights">9. Your Privacy Rights</a>
+          <a href="#security">10. Security &amp; Children</a>
+          <a href="#changes">11. Policy Updates</a>
+          <a href="#contact">12. Contact Us</a>
+        </nav>
+      </aside>
+
+      <div class="content">
+        <section class="policy-section" id="overview">
+          <div class="section-head">
+            <span class="section-num">1</span>
+            <h2>Overview &amp; No Account Required</h2>
+          </div>
+          <p>
+            <strong>Python Compiler</strong> (<code>com.Techdivora.python_compiler</code>) is a mobile Python 3
+            programming IDE for Android developed and published by <strong>TechDivora</strong>.
+          </p>
+          <p>
+            You can write, organize, import, export, check syntax, and run Python programs without creating an account
+            or signing in. TechDivora does <strong>not</strong> operate backend user-tracking servers and does
+            <strong>not</strong> directly collect your name, email address, phone number, contacts, precise location,
+            camera images, or microphone audio.
+          </p>
+        </section>
+
+        <section class="policy-section" id="local-storage">
+          <div class="section-head">
+            <span class="section-num">2</span>
+            <h2>Local Files, Settings &amp; History</h2>
+          </div>
+          <p>All project and preference data created inside the IDE is stored locally on your device:</p>
+          <ul>
+            <li>
+              <strong>Workspace Files:</strong> Your Python source and type-stub files (<code>.py</code>,
+              <code>.pyi</code>, <code>.pyw</code>), project folders, and starter templates are stored inside the
+              app's private workspace directory (<code>python_workspace</code>).
+            </li>
+            <li>
+              <strong>Preferences &amp; Drafts:</strong> Editor and runtime settings (theme, syntax highlighting theme,
+              font size and family, tab size, auto-save, line numbers, word wrap, bracket auto-close, code suggestions,
+              Python version, warning and optimization options, execution timeout, and selected execution provider),
+              open draft tabs, and active tab state are stored locally in Android <code>SharedPreferences</code>.
+            </li>
+            <li>
+              <strong>Recent Files &amp; Run History:</strong> Lists of recently opened files and past check/run
+              entries are stored locally on your device. You can clear them anytime under
+              <strong>Settings &rarr; Storage &amp; History</strong>.
+            </li>
+            <li>
+              <strong>Android Auto Backup:</strong> Because standard Android Auto Backup is enabled
+              (<code>allowBackup="true"</code>), Android may back up local app data to your personal Google account if
+              device backup is turned on in your Android system settings. TechDivora does not have access to those
+              backups.
+            </li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="execution">
+          <div class="section-head">
+            <span class="section-num">3</span>
+            <h2>Online Execution &amp; Connection Checks</h2>
+          </div>
+          <p>
+            Python programs execute remotely so you do not need to download a large local runtime. When you tap
+            <strong>Check</strong> or <strong>Run</strong>, the app transmits only the following over encrypted
+            <strong>HTTPS</strong> to the third-party execution service selected in Settings:
+          </p>
+          <ul>
+            <li>Your active Python source code.</li>
+            <li>Selected runtime options (such as Python version 3.8–3.14, syntax warnings, optimization mode <code>-O</code>, or syntax-check mode when tapping Check).</li>
+            <li>Optional standard input (<code>stdin</code>) that you enter during interactive execution.</li>
+          </ul>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Provider</th>
+                  <th>Endpoint</th>
+                  <th>Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Wandbox</strong><br /><span style="color:var(--text-muted);font-size:0.8rem;">CPython 3.8–3.14 (default)</span></td>
+                  <td><a href="https://wandbox.org" target="_blank" rel="noopener noreferrer">wandbox.org</a></td>
+                  <td>Remote Python execution &amp; syntax checks; reachability check via <code>/api/list.json</code>.</td>
+                </tr>
+                <tr>
+                  <td><strong>Compiler Explorer</strong><br /><span style="color:var(--text-muted);font-size:0.8rem;">Online Python 3.8–3.14</span></td>
+                  <td><a href="https://godbolt.org" target="_blank" rel="noopener noreferrer">godbolt.org</a></td>
+                  <td>Remote Python execution &amp; syntax checks; reachability check via <code>/api/version</code>.</td>
+                </tr>
+                <tr>
+                  <td><strong>Judge0 CE</strong><br /><span style="color:var(--text-muted);font-size:0.8rem;">Python 3</span></td>
+                  <td><a href="https://ce.judge0.com" target="_blank" rel="noopener noreferrer">ce.judge0.com</a></td>
+                  <td>Remote Python execution &amp; syntax checks; reachability check via <code>/languages</code>.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p style="margin-top:12px;">
+            Using <strong>Test Server Connection</strong> sends only a lightweight HTTPS reachability check to your
+            chosen provider and does <strong>not</strong> upload your source code. Any code submitted for execution is
+            governed by the respective third-party provider's privacy policy and terms of service.
+          </p>
+
+          <div class="callout warning">
+            <strong>Important tip:</strong> Never paste passwords, API keys, access tokens, or sensitive personal data
+            into Python code or <code>stdin</code> when running scripts on an online execution provider.
+          </div>
+        </section>
+
+        <section class="policy-section" id="import-export">
+          <div class="section-head">
+            <span class="section-num">4</span>
+            <h2>File Import, Export &amp; Sharing</h2>
+          </div>
+          <ul>
+            <li>
+              <strong>Import &amp; Export:</strong> Importing or exporting Python source files (<code>.py</code>,
+              <code>.pyi</code>, <code>.pyw</code>) uses the <strong>Android Storage Access Framework (SAF)</strong>
+              via the system file picker. The app only accesses the exact files you choose and does not scan your
+              device storage.
+            </li>
+            <li>
+              <strong>Share Source Code:</strong> When you tap Share, a temporary copy of the selected source file is
+              written to the app's private cache directory and passed to the Android system share sheet so you can send
+              it to another app of your choice.
+            </li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="ads">
+          <div class="section-head">
+            <span class="section-num">5</span>
+            <h2>Advertisements &amp; Consent (Google AdMob / UMP)</h2>
+          </div>
+          <p>
+            To keep Python Compiler free to use, the app integrates the <strong>Google Mobile Ads SDK (AdMob)</strong>
+            to display:
+          </p>
+          <ul>
+            <li><strong>Banner ads</strong> on the Home and Settings screens.</li>
+            <li><strong>Native ads</strong> within the Projects, Python Examples, and Tutorials lists.</li>
+            <li><strong>Interstitial ads</strong> when opening Run output or completing supported actions.</li>
+          </ul>
+          <p>
+            Ads are <strong>never</strong> shown inside the code editor or during active execution.
+          </p>
+          <p>
+            Depending on your device settings and consent choices, Google Mobile Ads SDK may automatically collect and
+            process signals such as the <strong>Android Advertising ID (<code>AD_ID</code>)</strong>, IP-derived
+            approximate (coarse) location, app interaction events, and performance/diagnostic metrics for ad delivery,
+            measurement, personalization, and fraud prevention.
+          </p>
+          <p>
+            Where required by privacy laws (such as GDPR in the EEA/UK or applicable US state privacy laws), the
+            <strong>Google User Messaging Platform (UMP)</strong> requests your consent before ad requests are made.
+            You can review or update your ad privacy choices anytime from
+            <strong>Settings &rarr; About &amp; Privacy &rarr; Ad Privacy &amp; Consent</strong> (when required in your
+            region).
+          </p>
+          <h3>Helpful Google Privacy Resources</h3>
+          <ul>
+            <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Technologies Policy</a></li>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+            <li><a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ad Settings &amp; Personalization Controls</a></li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="data-summary">
+          <div class="section-head">
+            <span class="section-num">6</span>
+            <h2>Data Safety Summary</h2>
+          </div>
+          <p>The table below summarizes how categories of data are handled by Python Compiler:</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Data Category</th>
+                  <th>Collected by TechDivora?</th>
+                  <th>Shared / Transmitted</th>
+                  <th>Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Name, email, account credentials</strong></td>
+                  <td><span class="pill pill-no">No</span></td>
+                  <td>Not collected</td>
+                  <td>No account or sign-in exists.</td>
+                </tr>
+                <tr>
+                  <td><strong>Source files, drafts, settings &amp; history</strong></td>
+                  <td><span class="pill pill-no">Local only</span></td>
+                  <td>Stored on device (optional Android Auto Backup)</td>
+                  <td>IDE workspace functionality and saved preferences.</td>
+                </tr>
+                <tr>
+                  <td><strong>Active Python code, options &amp; stdin</strong></td>
+                  <td><span class="pill pill-no">Not stored by us</span></td>
+                  <td><span class="pill pill-opt">Sent over HTTPS</span> to selected execution provider on Check/Run</td>
+                  <td>Online Python syntax checking and program execution.</td>
+                </tr>
+                <tr>
+                  <td><strong>Advertising ID, coarse region, ad interactions &amp; diagnostics</strong></td>
+                  <td><span class="pill pill-yes">Processed by Google AdMob</span></td>
+                  <td><span class="pill pill-opt">Subject to UMP consent</span></td>
+                  <td>Ad serving, measurement, and fraud prevention.</td>
+                </tr>
+                <tr>
+                  <td><strong>Precise location, camera, mic, contacts, SMS</strong></td>
+                  <td><span class="pill pill-no">No</span></td>
+                  <td>Never requested or accessed</td>
+                  <td>Not needed by the app.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="policy-section" id="permissions">
+          <div class="section-head">
+            <span class="section-num">7</span>
+            <h2>App Permissions</h2>
+          </div>
+          <p>Python Compiler follows the principle of least privilege and requests only the following permissions:</p>
+          <div class="perm-grid">
+            <div class="perm-box">
+              <div class="perm-box-title">
+                <code>INTERNET</code>
+                <span class="badge badge-blue" style="font-size:0.7rem;">Required</span>
+              </div>
+              <p>Used strictly for encrypted HTTPS communication with your selected Python execution provider, connection checks, and loading advertisements.</p>
+            </div>
+            <div class="perm-box">
+              <div class="perm-box-title">
+                <code>AD_ID</code>
+                <span class="badge badge-cyan" style="font-size:0.7rem;">Merged by AdMob</span>
+              </div>
+              <p>Added automatically by the Google Mobile Ads SDK for ad delivery, measurement, and fraud prevention, subject to your consent and device settings.</p>
+            </div>
+          </div>
+          <p style="margin-top:14px;">
+            The app does <strong>not</strong> request broad external storage permissions, location, camera, microphone,
+            contacts, calendar, phone state, or SMS permissions.
+          </p>
+        </section>
+
+        <section class="policy-section" id="retention">
+          <div class="section-head">
+            <span class="section-num">8</span>
+            <h2>Data Retention &amp; Deletion</h2>
+          </div>
+          <ul>
+            <li>
+              <strong>Local files &amp; history:</strong> Retained on your device until you remove them. You can delete
+              individual files/folders inside the IDE, clear recent files and run history via
+              <strong>Settings &rarr; Storage &amp; History</strong>, or erase all app data via Android system settings
+              or by uninstalling the app.
+            </li>
+            <li>
+              <strong>Online execution requests:</strong> TechDivora does not store your submitted source code or
+              output. Retention by Wandbox, Compiler Explorer, or Judge0 CE is governed by each provider's own policy.
+            </li>
+            <li>
+              <strong>Advertising identifiers &amp; signals:</strong> You can reset or delete your Android Advertising ID
+              anytime in <strong>Android Settings &rarr; Privacy &rarr; Ads</strong> (exact path varies by device).
+            </li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="rights">
+          <div class="section-head">
+            <span class="section-num">9</span>
+            <h2>Your Privacy Rights (GDPR / UK GDPR / US State Laws)</h2>
+          </div>
+          <p>
+            Depending on your jurisdiction, you may have the right to access, correct, delete, restrict, or object to
+            processing of personal data, or to withdraw consent for personalized advertising:
+          </p>
+          <ul>
+            <li>
+              <strong>Manage Ad Consent:</strong> In supported regions, open
+              <strong>Settings &rarr; About &amp; Privacy &rarr; Ad Privacy &amp; Consent</strong> inside the app to
+              review or change your choices.
+            </li>
+            <li>
+              <strong>Limit Ad Tracking:</strong> Disable or reset your Advertising ID in Android system settings.
+            </li>
+            <li>
+              <strong>Local Data Control:</strong> Because TechDivora does not hold user accounts or personal files on
+              our servers, you directly control, export, and delete your local files on your device.
+            </li>
+            <li>
+              <strong>Contact Requests:</strong> For questions about data processed by third-party services or any
+              privacy inquiry, email us using the contact details below.
+            </li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="security">
+          <div class="section-head">
+            <span class="section-num">10</span>
+            <h2>Security &amp; Children's Privacy</h2>
+          </div>
+          <h3>Security</h3>
+          <p>
+            All network traffic initiated by the app enforces encrypted HTTPS (cleartext HTTP traffic is disabled via
+            <code>usesCleartextTraffic="false"</code>). Local project files stay inside Android's sandboxed app storage,
+            and external file selection is mediated strictly through Android's Storage Access Framework.
+          </p>
+          <h3>Children's Privacy</h3>
+          <p>
+            Python Compiler is a general-audience software development and learning tool and is not directed to
+            children under 13 (or the minimum age of digital consent in your jurisdiction). TechDivora does not
+            knowingly collect personal information from children. If you believe a child has provided personal
+            information to us, please contact us so we can take appropriate action.
+          </p>
+        </section>
+
+        <section class="policy-section" id="changes">
+          <div class="section-head">
+            <span class="section-num">11</span>
+            <h2>Changes to This Privacy Policy</h2>
+          </div>
+          <p>
+            We may update this Privacy Policy from time to time to reflect new app features, updated third-party
+            services, or legal requirements. When changes are made, we will post the revised policy on this page and
+            update the <strong>Effective Date</strong> shown at the top. Continued use of Python Compiler after updates
+            take effect constitutes acceptance of the revised policy.
+          </p>
+        </section>
+
+        <section class="policy-section" id="contact">
+          <div class="section-head">
+            <span class="section-num">12</span>
+            <h2>Contact Us</h2>
+          </div>
+          <p>
+            If you have any questions, concerns, or feedback regarding this Privacy Policy or the Python Compiler app,
+            please reach out to TechDivora:
+          </p>
+          <div class="contact-box">
+            <div class="contact-info">
+              <span class="contact-label">TechDivora &bull; Privacy Support</span>
+              <a class="contact-email" href="mailto:techdivora@gmail.com?subject=Python%20Compiler%20Privacy%20Policy%20Inquiry">techdivora@gmail.com</a>
+            </div>
+            <div class="contact-actions">
+              <button type="button" class="btn" id="copyEmailBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                Copy Email
+              </button>
+              <a class="btn btn-primary" href="mailto:techdivora@gmail.com?subject=Python%20Compiler%20Privacy%20Policy%20Inquiry">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                Send Email
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <span>&copy; 2026 TechDivora. All rights reserved. Python Compiler (<code class="mono">com.Techdivora.python_compiler</code>).</span>
+      <div class="footer-links">
+        <a href="#top">Back to top &uarr;</a>
+        <a href="mailto:techdivora@gmail.com">Support</a>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy</a>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const themeToggle = document.getElementById('themeToggle');
+      const themeLabel = document.getElementById('themeLabel');
+      const themeIcon = document.getElementById('themeIcon');
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      const printBtn = document.getElementById('printBtn');
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+      const toast = document.getElementById('toast');
+      const EMAIL = 'techdivora@gmail.com';
+      let toastTimer = null;
+
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove('show');
+        }, 2200);
+      }
+
+      function applyTheme(theme) {
+        const isDark = theme === 'dark';
+        root.setAttribute('data-theme', isDark ? 'dark' : 'light');
+        if (metaTheme) {
+          metaTheme.setAttribute('content', isDark ? '#0D1117' : '#F3F6FA');
+        }
+        themeLabel.textContent = isDark ? 'Light' : 'Dark';
+        themeIcon.innerHTML = isDark
+          ? '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>'
+          : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+      }
+
+      let initialTheme = 'dark';
+      try {
+        const saved = localStorage.getItem('python_compiler_privacy_theme');
+        if (saved === 'light' || saved === 'dark') {
+          initialTheme = saved;
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+          initialTheme = 'light';
+        }
+      } catch (_) {}
+      applyTheme(initialTheme);
+
+      themeToggle.addEventListener('click', function () {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+        try {
+          localStorage.setItem('python_compiler_privacy_theme', next);
+        } catch (_) {}
+      });
+
+      printBtn.addEventListener('click', function () {
+        window.print();
+      });
+
+      copyEmailBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(EMAIL).then(function () {
+            showToast('Email copied: ' + EMAIL);
+          }).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      });
+
+      function fallbackCopy() {
+        const input = document.createElement('input');
+        input.value = EMAIL;
+        document.body.appendChild(input);
+        input.select();
+        try {
+          document.execCommand('copy');
+          showToast('Email copied: ' + EMAIL);
+        } catch (_) {
+          showToast(EMAIL);
+        }
+        document.body.removeChild(input);
+      }
+
+      // Highlight active Table of Contents link while scrolling
+      const tocLinks = Array.from(document.querySelectorAll('#tocNav a'));
+      const sections = tocLinks
+        .map(function (link) {
+          return document.querySelector(link.getAttribute('href'));
+        })
+        .filter(Boolean);
+
+      function updateActiveToc() {
+        const scrollPos = window.scrollY + 120;
+        let currentId = sections.length ? sections[0].id : '';
+        for (let i = 0; i < sections.length; i++) {
+          if (sections[i].offsetTop <= scrollPos) {
+            currentId = sections[i].id;
+          }
+        }
+        tocLinks.forEach(function (link) {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+        });
+      }
+
+      window.addEventListener('scroll', updateActiveToc, { passive: true });
+      updateActiveToc();
+    })();
+  </script>
+</body>
+</html>
