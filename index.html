@@ -845,13 +845,14 @@
       <div class="badge-row">
         <span class="badge badge-blue">Android Application</span>
         <span class="badge badge-green">No Account Required</span>
-        <span class="badge badge-cyan">HTTPS Encrypted</span>
+        <span class="badge badge-cyan">100% Offline Execution</span>
       </div>
       <h1>Privacy Policy for Python Compiler</h1>
       <p class="hero-lead">
         This Privacy Policy explains how <strong>TechDivora</strong> handles information when you use the
-        <strong>Python Compiler</strong> mobile IDE on Android. We designed the app to keep your projects local on your
-        device, avoid unnecessary permissions, and be transparent about online execution and advertising services.
+        <strong>Python Compiler</strong> mobile IDE on Android. All Python code runs completely offline on your device
+        via a built-in CPython 3.11 interpreter, keeping your projects local and avoiding unnecessary permissions while
+        remaining transparent about advertising services.
       </p>
       <div class="meta-grid">
         <div class="meta-item">
@@ -864,7 +865,7 @@
         </div>
         <div class="meta-item">
           <span class="meta-label">Effective Date</span>
-          <span class="meta-value">December 26, 2026</span>
+          <span class="meta-value">December 29, 2026</span>
         </div>
         <div class="meta-item">
           <span class="meta-label">Contact</span>
@@ -902,8 +903,8 @@
             <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
           </svg>
         </div>
-        <h3>Encrypted HTTPS Execution</h3>
-        <p>Only active code, selected Python version/options, and stdin are sent over HTTPS to the provider you choose.</p>
+        <h3>100% Offline Execution</h3>
+        <p>Your Python code, files, and stdin execute locally on your device using the built-in CPython 3.11 interpreter — nothing is sent to remote servers.</p>
       </div>
       <div class="highlight-card">
         <div class="highlight-icon amber">
@@ -924,7 +925,7 @@
         <nav id="tocNav">
           <a href="#overview">1. Overview &amp; No Account</a>
           <a href="#local-storage">2. Local Files &amp; Settings</a>
-          <a href="#execution">3. Online Execution</a>
+          <a href="#execution">3. Offline Execution</a>
           <a href="#import-export">4. File Import, Export &amp; Share</a>
           <a href="#ads">5. Ads &amp; Consent (AdMob)</a>
           <a href="#data-summary">6. Data Safety Summary</a>
@@ -970,7 +971,7 @@
             <li>
               <strong>Preferences &amp; Drafts:</strong> Editor and runtime settings (theme, syntax highlighting theme,
               font size and family, tab size, auto-save, line numbers, word wrap, bracket auto-close, code suggestions,
-              Python version, warning and optimization options, execution timeout, and selected execution provider),
+              syntax warnings, optimization mode <code>-O</code>, and execution timeout),
               open draft tabs, and active tab state are stored locally in Android <code>SharedPreferences</code>.
             </li>
             <li>
@@ -990,57 +991,21 @@
         <section class="policy-section" id="execution">
           <div class="section-head">
             <span class="section-num">3</span>
-            <h2>Online Execution &amp; Connection Checks</h2>
+            <h2>On-Device Offline Execution</h2>
           </div>
           <p>
-            Python programs execute remotely so you do not need to download a large local runtime. When you tap
-            <strong>Check</strong> or <strong>Run</strong>, the app transmits only the following over encrypted
-            <strong>HTTPS</strong> to the third-party execution service selected in Settings:
+            Python Compiler includes a built-in <strong>CPython 3.11 interpreter</strong> (bundled via Chaquopy) so all
+            syntax checks and programs execute <strong>100% offline</strong> directly on your device:
           </p>
           <ul>
-            <li>Your active Python source code.</li>
-            <li>Selected runtime options (such as Python version 3.8–3.14, syntax warnings, optimization mode <code>-O</code>, or syntax-check mode when tapping Check).</li>
-            <li>Optional standard input (<code>stdin</code>) that you enter during interactive execution.</li>
+            <li>Your Python source code, project files, and standard input (<code>stdin</code>) are <strong>never</strong> uploaded to remote execution servers.</li>
+            <li>Scripts execute inside an isolated local Android process (<code>:python</code>) with a temporary working directory so your code runs safely without affecting app stability.</li>
+            <li>Using <strong>Test Offline Runtime</strong> in Settings checks only the local embedded interpreter on your device and makes no network requests.</li>
+            <li>Temporary JSON request/response files created in the app's private cache directory during execution are deleted automatically as soon as the run finishes, times out, or is stopped.</li>
           </ul>
-
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Provider</th>
-                  <th>Endpoint</th>
-                  <th>Purpose</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><strong>Wandbox</strong><br /><span style="color:var(--text-muted);font-size:0.8rem;">CPython 3.8–3.14 (default)</span></td>
-                  <td><a href="https://wandbox.org" target="_blank" rel="noopener noreferrer">wandbox.org</a></td>
-                  <td>Remote Python execution &amp; syntax checks; reachability check via <code>/api/list.json</code>.</td>
-                </tr>
-                <tr>
-                  <td><strong>Compiler Explorer</strong><br /><span style="color:var(--text-muted);font-size:0.8rem;">Online Python 3.8–3.14</span></td>
-                  <td><a href="https://godbolt.org" target="_blank" rel="noopener noreferrer">godbolt.org</a></td>
-                  <td>Remote Python execution &amp; syntax checks; reachability check via <code>/api/version</code>.</td>
-                </tr>
-                <tr>
-                  <td><strong>Judge0 CE</strong><br /><span style="color:var(--text-muted);font-size:0.8rem;">Python 3</span></td>
-                  <td><a href="https://ce.judge0.com" target="_blank" rel="noopener noreferrer">ce.judge0.com</a></td>
-                  <td>Remote Python execution &amp; syntax checks; reachability check via <code>/languages</code>.</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p style="margin-top:12px;">
-            Using <strong>Test Server Connection</strong> sends only a lightweight HTTPS reachability check to your
-            chosen provider and does <strong>not</strong> upload your source code. Any code submitted for execution is
-            governed by the respective third-party provider's privacy policy and terms of service.
-          </p>
-
-          <div class="callout warning">
-            <strong>Important tip:</strong> Never paste passwords, API keys, access tokens, or sensitive personal data
-            into Python code or <code>stdin</code> when running scripts on an online execution provider.
+          <div class="callout">
+            <strong>No remote code execution:</strong> All online compiler backends have been removed from the app.
+            You can write, check syntax, and run Python programs completely offline, including in airplane mode.
           </div>
         </section>
 
@@ -1133,9 +1098,9 @@
                 </tr>
                 <tr>
                   <td><strong>Active Python code, options &amp; stdin</strong></td>
-                  <td><span class="pill pill-no">Not stored by us</span></td>
-                  <td><span class="pill pill-opt">Sent over HTTPS</span> to selected execution provider on Check/Run</td>
-                  <td>Online Python syntax checking and program execution.</td>
+                  <td><span class="pill pill-no">Local only</span></td>
+                  <td>Processed strictly on device (never transmitted)</td>
+                  <td>100% offline Python syntax checking and program execution.</td>
                 </tr>
                 <tr>
                   <td><strong>Advertising ID, coarse region, ad interactions &amp; diagnostics</strong></td>
@@ -1166,7 +1131,7 @@
                 <code>INTERNET</code>
                 <span class="badge badge-blue" style="font-size:0.7rem;">Required</span>
               </div>
-              <p>Used strictly for encrypted HTTPS communication with your selected Python execution provider, connection checks, and loading advertisements.</p>
+              <p>Used strictly for loading Google Mobile Ads and UMP consent checks over HTTPS. Python compilation and program execution are 100% offline.</p>
             </div>
             <div class="perm-box">
               <div class="perm-box-title">
@@ -1195,8 +1160,9 @@
               or by uninstalling the app.
             </li>
             <li>
-              <strong>Online execution requests:</strong> TechDivora does not store your submitted source code or
-              output. Retention by Wandbox, Compiler Explorer, or Judge0 CE is governed by each provider's own policy.
+              <strong>Temporary execution files:</strong> Any temporary request/response files created in the app's
+              private cache during offline execution are deleted automatically as soon as the run completes, times out,
+              or is cancelled.
             </li>
             <li>
               <strong>Advertising identifiers &amp; signals:</strong> You can reset or delete your Android Advertising ID
@@ -1241,9 +1207,10 @@
           </div>
           <h3>Security</h3>
           <p>
-            All network traffic initiated by the app enforces encrypted HTTPS (cleartext HTTP traffic is disabled via
-            <code>usesCleartextTraffic="false"</code>). Local project files stay inside Android's sandboxed app storage,
-            and external file selection is mediated strictly through Android's Storage Access Framework.
+            All ad and consent network traffic initiated by the app enforces encrypted HTTPS (cleartext HTTP traffic is
+            disabled via <code>usesCleartextTraffic="false"</code>). Python code runs inside an isolated local process
+            (<code>:python</code>), local project files stay inside Android's sandboxed app storage, and external file
+            selection is mediated strictly through Android's Storage Access Framework.
           </p>
           <h3>Children's Privacy</h3>
           <p>
